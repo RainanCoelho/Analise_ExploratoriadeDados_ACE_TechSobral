@@ -1,0 +1,56 @@
+# Tema do painel. Os valores vêm do DESIGN.md › Foundations; os mesmos
+# hex estão em tema.py para os gráficos. Mudou aqui, mude lá também.
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1c5cab"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f3f2ee"
+textColor = "#1b1b19"
+linkColor = "#1c5cab"
+borderColor = "#dedcd5"
+dataframeBorderColor = "#ecebe6"
+dataframeHeaderBackgroundColor = "#f3f2ee"
+dataframeHeaderTextColor = "#5f5e59"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "0.375rem"
+buttonRadius = "0.375rem"
+paddingTop = "2rem"
+paddingBottom = "4rem"
+codeTextColor = "#1b1b19"
+codeBackgroundColor = "#f3f2ee"
+
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+baseFontSize = 15
+headingFontSizes = ["1.875rem", "1.25rem", "1rem"]
+headingFontWeights = 600
+metricValueFontSize = "1.875rem"
+metricValueFontWeight = 500
+
+# Cores de status (st.info, st.warning, st.error, st.success)
+blueColor = "#1c5cab"
+blueTextColor = "#1c5cab"
+blueBackgroundColor = "#eaf1fa"
+yellowColor = "#8a5a00"
+yellowTextColor = "#8a5a00"
+yellowBackgroundColor = "#fdf3dc"
+orangeColor = "#8a5a00"
+orangeTextColor = "#8a5a00"
+orangeBackgroundColor = "#fdf3dc"
+redColor = "#a8322f"
+redTextColor = "#a8322f"
+redBackgroundColor = "#fbecea"
+greenColor = "#006300"
+greenTextColor = "#006300"
+greenBackgroundColor = "#e8f3e8"
+grayTextColor = "#5f5e59"
+
+chartCategoricalColors = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6", "#e34948"]
+chartSequentialColors = ["#cde2fb", "#b7d3f6", "#9ec5f4", "#86b6ef", "#6da7ec", "#3987e5", "#256abf", "#1c5cab", "#184f95", "#0d366b"]
