@@ -6,7 +6,7 @@ Trabalho da disciplina **ACE Desenvolvimento e Implementação de Sistemas**, cu
 
 Este repositório guarda o tratamento das abas `produto` e `movimentacao` da base simulada do TEC SOBRAL: os notebooks em que o tratamento foi desenvolvido, a pipeline que o repete de forma automática e um painel em Streamlit que apresenta as duas bases tratadas. É a versão da **3ª entrega (04/12)**, que consolida os ajustes feitos desde o diagnóstico inicial.
 
-**Painel online:** [techsobralace.streamlit.app](https://techsobralace.streamlit.app)
+**Painel online:** [techsobralace.streamlit.app](https://techsobral.streamlit.app/)
 
 ---
 
@@ -271,7 +271,7 @@ O painel abre em `http://localhost:8501`. O segundo comando é opcional: sem `da
 
 ### Versão publicada
 
-O painel está no Streamlit Community Cloud, em [techsobralace.streamlit.app](https://techsobralace.streamlit.app).
+O painel está no Streamlit Community Cloud, em [techsobralace.streamlit.app](https://techsobral.streamlit.app/).
 
 No plano gratuito, o app dorme depois de um tempo sem visitas. Quem abrir nesse momento vê o botão "Yes, get this app back up!". Depois de acordar, o painel leva cerca de 30 segundos para gerar as bases tratadas.
 
